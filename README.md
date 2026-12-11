@@ -1,17 +1,5 @@
 # what the hell is this**
-- test
-
-**No Overclock & Root Version Features**
-- Everything in main version, **except**;
-- CPU & GPU overclock.
-- Floor under the GPU clock ceiling.
-- KernelSU & SUSFS
-
-**Recommendation**
-- On One UI ROMs, disabling RAM Plus is recommended for better performance.
-
-**Known Issues**
-- Nothing.
+me try to learn android kernel development :3
 
 # Installation
 **Installation — Odin3**
