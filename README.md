@@ -6,3 +6,5 @@ me try to learn android kernel development :3
 
 **Credits**
 - Base kernel: [langsdorff](https://github.com/clangsdorff/langsdorffkernel-a13)
+
+- Claude/Deepseep 🫩
