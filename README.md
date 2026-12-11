@@ -2,26 +2,7 @@
 me try to learn android kernel development :3
 
 # Installation
-**Installation — Odin3**
-> The `.tar` contains only the kernel. It does not boot without the A14 vendor and odm, flash "_vendor.zip" and "_odm.img" from TWRP first (see below).
-
-1. Download the latest ".tar" from the release.
-2. Power off the device.
-3. Boot into Download Mode (connect to PC while holding Volume UP + Volume DOWN).
-4. Open Odin3 and place the `.tar` into the `AP` slot.
-5. Flash and wait for the device to reboot.
-
-**Installation — TWRP**
-1. Download the latest kernel ".zip", "_vendor.zip" and "_odm.img" from the release.
-2. Boot into Recovery Mode (TWRP).
-3. Select `Install` → choose the kernel `.zip` file.
-4. Extract "_vendor.zip", select `Install Image` → choose the `.img` and flash it to `Vendor`.
-5. Select `Install Image` → choose "_odm.img" and flash it to `ODM`.
-6. Format data (once, when coming from stock or an unencrypted build).
-7. Reboot.
-
-**Join / Follow**
-- Telegram: https://t.me/a14stuffs
+> though odin (ap slot)
 
 **Credits**
 - Base kernel: [Gabriel2392](https://github.com/Gabriel2392)
