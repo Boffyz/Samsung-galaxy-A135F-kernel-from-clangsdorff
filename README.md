@@ -1,28 +1,5 @@
-# langsdorffkernel A14 Vendor Port for Samsung Galaxy A13 4G (A135F)
-**Features**
-- Runs the Galaxy A14 4G (A145F) Android 15 vendor on the A13, replacing the stock 32-bit vendor and the 4.19 kernel.
-- Fixed touchscreen compatibility on GSI builds.
-- CPU overclocked to 2210 MHz and GPU overclocked to 1196 MHz.
-- Boots into the `energy_aware` governor instead of `schedutil`.
-- Reworked GPU DVFS: fixed the dead highspeed jump, retuned thresholds, lowered the CPU floors.
-- Every GPU clock step reachable and holdable. 1105 MHz opens at 65% utilization, 1196 MHz at 70%.
-- Floor under the GPU clock ceiling, default 1001 MHz.
-- Runtime tunables for the GPU ceiling floor and the governor redirect.
-- Samsung input booster, short CPU and memory speed-up on taps, scrolling and key presses.
-- Backported upstream menu idle governor, better sleep state choices and faster wake-up.
-- Backported lazy RCU from Linux 6.2 with callback offloading on all CPUs, fewer wake-ups while idle.
-- Backported batched TLB flushing from Linux 6.5, less stutter while switching apps and swapping.
-- Backported PSI optimizations from Linux 6.1, faster memory pressure tracking for lmkd.
-- Backported f2fs block age extent cache from Linux 6.2, less garbage collection on the eMMC.
-- zram recompression with zstd 1.5.7 and 8-page zsmalloc chains, more apps stay in memory.
-- Multi-gen LRU page cache fix, frequently read app files stay cached.
-- Official KernelSU v3.3.1 with SUSFS v2.3.0.
-- Removed firmware checks from check_connection in novatek touchscreen driver to fix 2 seconds delay for RestlessOS treble patchset based GSI's
-- Built-in hook for the `${fps_position}` bug in flagship FOD ports.
-- A13 fingerprint (Egis ET528), NFC (NXP PN557) and cameras (S5KJN1, GC08A3, GC5035, GC02M1) on the A14 vendor.
-- /data encrypted with the stock A14 FBE flags.
-- AVB and some security checks disabled.
-- Merged with android13-5.10-lts, based on Linux 5.10.276.
+# what the hell is this**
+- test
 
 **No Overclock & Root Version Features**
 - Everything in main version, **except**;
