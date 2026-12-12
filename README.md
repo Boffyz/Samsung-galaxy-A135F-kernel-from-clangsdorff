@@ -8,3 +8,6 @@ me try to learn android kernel development :3
 - Base kernel: [langsdorff](https://github.com/clangsdorff/langsdorffkernel-a13)
 
 - Claude/Deepseep 🫩
+
+# is it stable enough?
+its a personal fork but your choice ig
